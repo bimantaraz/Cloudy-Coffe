@@ -18,7 +18,7 @@ Route::get('/', function () {
         ->get();
 
     return view('welcome', compact('products'));
-});
+})->name('home');
 
 // Public Menu Routes
 Route::get('/menu', [MenuController::class, 'index'])->name('menu');
